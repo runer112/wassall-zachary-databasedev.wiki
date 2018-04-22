@@ -1,1 +1,1 @@
-![](https://user-images.githubusercontent.com/6608979/39100930-11913cd6-4660-11e8-85b0-78f8136f973c.png)
+![proximit-uml](https://user-images.githubusercontent.com/6608979/39100972-cb9852ea-4660-11e8-9134-d5e5e2813152.png)
