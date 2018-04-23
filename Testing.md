@@ -13,12 +13,14 @@
 12. Log in as alice.
 13. Navigate to copied the URL of dan's profile.
 14. Click on the "Friend" button in the top-right.
-15. Verify that alice appears as a friend of dan's.
-16. Click on "Profile" in the navbar to return to alice's profile.
-17. Verify that alice appears as a friend of dan's and that the "Friend" button now says "Unfriend".
-18. Click on the "Unfriend" button in the top-right.
-19. Click on "Profile" in the navbar.
-20. Verify that dan is no longer a friend of alice's.
+15. Verify that alice appears in dan's list of friends.
+16. Click on "alice" or "Profile" in the navbar to return to alice's profile.
+17. Verify that dan appears in alice's list of friends.
+18. Click on "dan" in alice's list of friends.
+19. Verify that the "Friend" button now says "Unfriend".
+20. Click on the "Unfriend" button in the top-right.
+21. Click on "Profile" in the navbar.
+22. Verify that dan is no longer a friend of alice's.
 
 ## 2. Domain object search
 1. Log in as any user (or no user).
