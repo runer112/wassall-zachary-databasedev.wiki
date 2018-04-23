@@ -74,7 +74,7 @@
 5. Click on the "Create" button.
 6. Verify that the route alert appears under the header with the relative time posted.
 7. Click on "Routes" in the navbar.
-8. Select a different route from the route selected in step 3.
+8. Select a different route (different line, not just direction) from the route selected in step 3.
 9. Verify that the route alert does not appear.
 10. Click on "Routes" in the navbar.
 11. Select the route selected in step 3.
