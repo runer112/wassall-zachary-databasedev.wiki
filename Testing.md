@@ -25,7 +25,7 @@
 ## 2. Domain object search
 1. Log in as any user (or no user).
 2. Click on "Stops" in the navbar.
-3. Type part of a stop name (ex. "rug", "street").
+3. Type part of a stop name (ex. "rug", "street") and press "enter" or click the search button.
 4. Verify that matching stop names are populated (and sorted alphabetically).
 
 ## 3. Domain object detail
@@ -38,7 +38,7 @@
 
 ## 4. View domain-user relationships
 1. Log in as alice.
-2. Verify that favorite route/stop predicted departure times appear on the home page.
+2. Verify that favorite route/stop predicted departure times (for Ruggles and North Station on the Orange Line) appear on the home page.
 3. Click on "Profile" in the navbar.
 4. Verify that the same favorite route/stop predicted departure times appear on alice's profile page.
 5. Click on alice's friend "bob".
@@ -66,8 +66,8 @@
 1. Log in as alice.
 2. Click on "Routes" in the navbar.
 3. Select "Orange Line (Northbound)".
-4. Verify that all stops on that route are listed (and in the correct order; Forest Hills should be first, Oak Grove should be list).
-5. Verify that route alerts appear under the header.
+4. Verify that route alerts appear under the header.
+5. Verify that all stops on that route are listed (and in the correct order; Forest Hills should be first, Oak Grove should be list).
 
 ## 7b. Manage domain-domain relationship (as official)
 1. Log in as bob (not alice!).
@@ -75,7 +75,7 @@
 3. Select a route.
 4. At the bottom of the page, enter an alert message.
 5. Click on the "Create" button.
-6. Verify that the route alert appears under the header with the relative time posted.
+6. Verify that the route alert appears under the header with the relative time posted (should initially say "a few seconds ago").
 7. Click on "Routes" in the navbar.
 8. Select a different route (different line, not just direction) from the route selected in step 3.
 9. Verify that the route alert does not appear.
@@ -92,7 +92,7 @@ _There is no admin-specific method for this. An admin simply registers a new use
 2. Click on "Register" in the navbar.
 3. Enter a username, password, and password verification.
 4. Click on the "Register" button.
-5. Verify that you are now logged in: the navbar should have "Profile" and "Logout" links.
+5. Verify that you are now logged in; the navbar should have "Profile" and "Logout" links.
 6. Click on "Profile" in the navbar and verify that it shows the created account's profile.
 
 ## 9. List users (as admin)
