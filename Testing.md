@@ -59,11 +59,29 @@
 8. Click on the "Unfavorite" button in the rop-right to delete the favorite.
 9. Go to the home page ("ProximiT" in the navbar) and verify that the favorite has been deleted.
 
-## 7. View domain-domain relationships
+## 7a. View domain-domain relationships
+1. Log in as alice.
+2. Click on "Routes" in the navbar.
+3. Select "Orange Line (Northbound)".
+4. Verify that all stops on that route are listed (and in the correct order).
+5. Verify that route alerts appear under the header (in descending order of time posted).
+
+## 7b. Manage domain-domain relationship (as official)
 1. Log in as alice.
 2. Click on "Routes" in the navbar.
 3. Select a route.
-4. Verify that all stops on that route are listed (and in the correct order).
+4. At the bottom of the page, enter an alert message.
+5. Click on the "Create" button.
+6. Verify that the route alert appears under the header with the relative time posted.
+7. Click on "Routes" in the navbar.
+8. Select a different route from the route selected in step 3.
+9. Verify that the route alert does not appear.
+10. Click on "Routes" in the navbar.
+11. Select the route selected in step 3.
+12. Verify that the created alert has persisted.
+13. Click the "x" on the right of the created alert to delete it.
+14. Refresh the page.
+15. Verify that the created alert has been deleted.
 
 ## 8. Create user
 _There is no admin-specific method for this. An admin simply registers a new user like anyone else._
@@ -74,12 +92,12 @@ _There is no admin-specific method for this. An admin simply registers a new use
 5. Verify that you are now logged in: the navbar should have "Profile" and "Logout" links.
 6. Click on "Profile" in the navbar and verify that it shows the created account's profile.
 
-## 9. List users as admin
+## 9. List users (as admin)
 1. Log in as admin.
 2. Click on "Admin > Users" in the navbar.
 3. Verify that the list of users appears.
 
-## 10. Update user as admin
+## 10. Update user (as admin)
 _Please only test this with a user you have created. The existing users have been set up for other tests._
 1. Log in as admin.
 2. Click on "Admin > Users" in the navbar.
@@ -90,7 +108,7 @@ _Please only test this with a user you have created. The existing users have bee
 7. Refresh the page.
 8. Verify that the changes have persisted.
 
-## 11. Delete user as admin
+## 11. Delete user (as admin)
 _Please only test this with a user you have created. The existing users have been set up for other tests._
 1. Log in as admin.
 2. Click on "Admin > Users" in the navbar.
