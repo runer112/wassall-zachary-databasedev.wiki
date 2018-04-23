@@ -63,8 +63,8 @@
 1. Log in as alice.
 2. Click on "Routes" in the navbar.
 3. Select "Orange Line (Northbound)".
-4. Verify that all stops on that route are listed (and in the correct order).
-5. Verify that route alerts appear under the header (in descending order of time posted).
+4. Verify that all stops on that route are listed (and in the correct order; Forest Hills should be first, Oak Grove should be list).
+5. Verify that route alerts appear under the header.
 
 ## 7b. Manage domain-domain relationship (as official)
 1. Log in as alice.
