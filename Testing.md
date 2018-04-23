@@ -67,7 +67,7 @@
 5. Verify that route alerts appear under the header.
 
 ## 7b. Manage domain-domain relationship (as official)
-1. Log in as alice.
+1. Log in as bob (not alice!).
 2. Click on "Routes" in the navbar.
 3. Select a route.
 4. At the bottom of the page, enter an alert message.
